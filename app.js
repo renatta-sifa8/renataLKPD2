@@ -1,6 +1,4 @@
-import { HomePages } from "./pages/home.js";
+import { router } from "./router.js";
 
-const home = new HomePages().render();
-
-const app = document.getElementById("app");
-app.innerHTML = home;
+window.addEventListener("hashchange", router);
+window.addEventListener("DOMContentLoaded", router);
